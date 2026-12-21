@@ -11,9 +11,10 @@
         <link rel="stylesheet" href="./style.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+
+        <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">    
     </head>
-    <body>
+    <body class="homepage">
         <header>
             <a href="./index.html" class="logo">
                 <img src="./images/chetwynd-logo.png" alt="Chilwell Station Welfare logo">
@@ -47,87 +48,169 @@
                 </ul>
             </nav>
         </header>
+        
         <main>
-            <section class="hero">
-                <img src="./images/welfare.jpg" alt="Chilwell Station">
 
-                <div class="hero-text">
-                    <h1>Welcome to Chilwell Station Welfare</h1>
+            <!-- HERO SECTION -->
+            <section class="home-hero">
+
+                <img
+                    src="./images/welfare.jpg"
+                    alt=""
+                    class="home-hero-image"
+                >
+
+                <div class="home-hero-overlay"></div>
+
+                <div class="home-hero-content">
+
+                    <p class="hero-eyebrow">43 HQ & SP SQN · CHETWYND BARRACKS</p>
+
+                    <h1>Chilwell Station Welfare</h1>
+
                     <p>
-                        Information, support and community resources for Service personnel,
-                        families and the wider station community at Chetwynd Barracks, Chilwell.
+                        Supporting Service personnel, families and our wider
+                        station community through welfare, facilities and
+                        community resources.
+                    </p>
+
+                    <a href="#welfare-team" class="hero-scroll">
+                        Meet the Welfare Team
+                        <span>↓</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- MEET THE TEAM -->
+            <section class="home-team-section" id="welfare-team">
+
+                <div class="section-heading">
+                    <p class="section-eyebrow">HERE TO SUPPORT YOU</p>
+                    <h2>Meet the Welfare Team</h2>
+                    <p>
+                        Your Welfare Team is here to support the station
+                        community. Find out who we are and how to contact us.
                     </p>
                 </div>
-            </section>
 
-            <section class="introduction">
+                <div class="home-team-grid">
 
-                <h2>Supporting the Chilwell Station Community</h2>
+                    <article class="home-team-card">
 
-                <p>
-                    Chilwell Station Welfare provides information, support and community
-                    resources for Service personnel, families and the wider station
-                    community at Chetwynd Barracks in Chilwell, Nottinghamshire.
-                </p>
+                        <img
+                            src="./images/welfare-officer-headshot.png"
+                            alt="Maj Simon Reynolds"
+                        >
 
-                <p>
-                    Explore welfare support, community facilities, activities, events and
-                    useful local information to help you make the most of station life.
-                </p>
+                        <div class="team-card-content">
+                            <h3>Maj Reynolds, Si</h3>
+                            <p class="team-role">Unit Welfare Officer</p>
+                            <p>
+                                Providing welfare oversight and support
+                                for the station community.
+                            </p>
+                            <a href="mailto:simon.reynolds793@mod.gov.uk">Simon.Reynolds793@mod.gov.uk</a>
+                            <br><a href="tel:+443033778896">+44 303 385 3714</a>
+                        </div>
 
-            </section>
+                    </article>
 
-            </section>
-            <section>
-                <h2 id="meet-team">Meet the Team</h2>
-                <div class="profiles">
-                    <section class="profile">
-                        <img class="uwo-headshot" src="./images/welfare-officer-headshot.png" alt="Profile of welfare officer">
-                        <h2>Maj Reynolds, Si</h2>
-                        <p class="role">Unit Welfare Officer</p>
-                        <a href="mailto:simon.reynolds793@mod.gov.uk">Simon.Reynolds793@mod.gov.uk</a>
-                        <a href="tel:+443033778896">+44 303 385 3714</a>
-                    </section>
-                    <section class="profile">
-                        <img src="./images/molly-martin-headshot-.png" alt="Profile of welfare JNCO">
-                        <h2>Pte Martin, Molly</h2>
-                        <p class="role">Welfare JNCO</p>
-                        <a href="mailto:8ENGRX-43SQN-WELFARE@mod.gov.uk">8ENGRX-43SQN-WELFARE@mod.gov.uk</a>
-                        <a href="tel:+443033670033">+44 303 367 0033</a>
-                    </section>
-                    <section class="profile">
-                        <img src="./images/community-developer-worker.png" alt="Profile of community worker">
-                        <h2>Miss Wilson, Siobhan</h2>
-                        <p class="role">Community Development Worker</p>
-                        <a href="mailto:siobhan.wilson308@mod.gov.uk">siobhan.wilson308@mod.gov.uk</a>
-                        <br><a href="tel:+447973623948">07973623948</a>
-                    </section>
+
+                    <article class="home-team-card">
+
+                        <img
+                            src="./images/molly-martin-headshot-.png"
+                            alt="Molly Martin"
+                        >
+
+                        <div class="team-card-content">
+                            <h3>Pte Martin, Molly</h3>
+                            <p class="team-role">Welfare JNCO</p>
+                            <p>
+                                Supporting welfare services, facilities
+                                and community activities.
+                            </p>
+                            <a href="mailto:8ENGRX-43SQN-WELFARE@mod.gov.uk">8ENGRX-43SQN-WELFARE@mod.gov.uk</a>
+                            <br><a href="tel:+443033670033">+44 303 367 0033</a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="home-team-card">
+
+                        <img
+                            src="./images/community-developer-worker.png"
+                            alt="Siobhan Wilson"
+                        >
+
+                        <div class="team-card-content">
+                            <h3>Miss Wilson, Siobhan</h3>
+                            <p class="team-role">Community Development Worker</p>
+                            <p>
+                                Supporting community engagement and
+                                opportunities for families.
+                            </p>
+                            <a href="mailto:siobhan.wilson308@mod.gov.uk">siobhan.wilson308@mod.gov.uk</a>
+                            <br><a href="tel:+447973623948">07973623948</a>
+                        </div>
+
+                    </article>
+
                 </div>
-            </section>
-
-            <section class="quick-links">
-
-                <a href="./contact-house.html">
-                    <h2>Contact House Availability</h2>
-                    <p>Check availability and find out more about the Contact Houses.</p>
-                </a>
-
-                <a href="./whats-on.html">
-                    <h2>Community Hub Programme</h2>
-                    <p>See what's happening at the Community Hub.</p>
-                </a>
 
             </section>
-            <section class="notices">
-                <h2>Latest Notices</h2>
+
+
+            <!-- QUICK LINKS -->
+            <section class="home-explore">
+
+                <div class="section-heading">
+                    <p class="section-eyebrow">EXPLORE CHILWELL</p>
+                    <h2>How can we help?</h2>
+                </div>
+
+                <div class="quick-links">
+
+                    <a href="./contact-house.html">
+                        <h2>Contact Houses</h2>
+                        <p>Find accommodation information and booking details.</p>
+                    </a>
+
+                    <a href="./whats-on.html">
+                        <h2>What's On</h2>
+                        <p>Discover upcoming events and community activities.</p>
+                    </a>
+
+                    <a href="./welfare-support.html">
+                        <h2>Welfare & Support</h2>
+                        <p>Find welfare information and useful support services.</p>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- NOTICES -->
+            <section class="home-notices">
+
+                <div class="section-heading">
+                    <p class="section-eyebrow">STAY INFORMED</p>
+                    <h2>Latest Notices</h2>
+                </div>
 
                 <article>
                     <h3>No notices to display</h3>
-                    <p></p>
                 </article>
+
             </section>
 
         </main>
+
         <footer>
             <p>Maintained by 43 HQ & SP SQN Welfare Team</p>
             <p>Version 2.0 | Last updated August 2026</p>
